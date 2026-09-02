@@ -1,4 +1,10 @@
 function pkg --description 'Package utilities'
+    # Check if yay is available
+    if not command -q yay
+        echo "Error: yay not found" >&2
+        return 1
+    end
+
     set -l CACHE_FILE "/tmp/pkg-sizes.cache"
     set -l CACHE_TTL (math "60 * 30") # 30 minutes
 
@@ -26,43 +32,23 @@ function pkg --description 'Package utilities'
     # "%O" for optional depends
     # "%P" for provides and "%R" for replaces.
     switch $argv[1]
-        # clear or clean => clear cache
+
         case clean clear
             rm $CACHE_FILE 2>/dev/null
             echo "Cache cleared."
         case info
             set -l pkg $argv[2]
-            # Fetch basic info (name, version, repo, description, URL)
-            set -l base_info (yay -S --print-format "%n
-%v
-%r
-%d
-%u
-%s
-%D
-%O
-" $pkg 2>/dev/null)
 
-            if test $status -ne 0 -o -z "$base_info"
-                set_color red
-                echo "Package '$pkg' not found."
-                set_color normal
-                return 1
-            end
+            set -l info (pkg json $pkg)
 
-            set -l name $base_info[1]
-            set -l ver $base_info[2]
-            set -l repo $base_info[3]
-            set -l desc $base_info[4]
-            set -l url $base_info[5]
-            set -l size $base_info[6]
-            set -l deps $base_info[7]
-            set -l opt_deps $base_info[8]
-
-            # Download size (in MiB)
-            test -z "$size"; and set size "???"
-
-            # Dependencies
+            set -l name $(echo $info | jq -r '.name')
+            set -l ver $(echo $info | jq -r 'version')
+            set -l repo $(echo $info | jq -r '.repository')
+            set -l desc $(echo $info | jq -r '.description')
+            set -l url $(echo $info | jq -r '.url')
+            set -l size $(echo $info | jq -r '.size')
+            set -l deps $(echo $info | jq -r '.dependencies.required')
+            set -l opt_deps $(echo $info | jq -r '.dependencies.optional')
 
             # --- Output ---
             set_color brwhite
@@ -76,7 +62,7 @@ function pkg --description 'Package utilities'
             echo $name
             set_color normal
 
-            if test -n "$desc" -a "$desc" != None
+            if test -n "$desc"
                 printf "%-14s " "Description:"
                 set_color white
                 echo $desc
@@ -98,7 +84,7 @@ function pkg --description 'Package utilities'
             echo "$size MiB"
             set_color normal
 
-            if test -n "$url" -a "$url" != None
+            if test -n "$url"
                 printf "%-14s " "URL:"
                 set_color brblue
                 echo $url
@@ -106,50 +92,128 @@ function pkg --description 'Package utilities'
             end
 
             # Dependencies
-            if test (count $deps) -gt 0 -a "$deps" != ""
+            if test -n "$deps"
                 echo ""
-                set_color bryellow
-                echo "Dependencies:"
-                set_color normal
-                for d in $(string split " " $deps | uniq)
-                    if test -z "$d"
-                        continue
+                echo "$(set_color bryellow)Dependencies:$(set_color normal)"
+                for dep in $(string split " " $deps | uniq)
+                    set -l desc $(yay -S --print-format "%d" $dep 2>/dev/null)
+                    if test -z "$desc"
+                        echo "- $(set_color white)$dep$(set_color normal)"
+                    else
+                        echo "- $(set_color white)$dep$(set_color normal) ($desc)"
                     end
-                    printf "- %s\n" $d
                 end
             end
 
-            if test (count $opt_deps) -gt 0 -a "$opt_deps" != ""
+            if test -n "$opt_deps"
                 echo
-                set_color brwhite
-                echo "Optional Dependencies:"
-                set_color normal
+                echo "$(set_color brblue)Optional Dependencies:$(set_color normal)"
 
                 for dep in $(string replace ':' '' $(string split ": " $(string match --all -r '(\w+):' $opt_deps)) | uniq)
-                    printf "- %s\n" $dep
+                    set -l desc $(yay -S --print-format "%d" $dep 2>/dev/null)
+                    if test -z "$desc"
+                        echo "- $(set_color white)$dep$(set_color normal)"
+                    else
+                        echo "- $(set_color white)$dep$(set_color normal) ($desc)"
+                    end
+
                 end
             end
-        case deps
-            # List the dependencies of a  package
-            expac -1 -S '%D' $argv[2..-1]
-        case optional
-            # List the optional dependencies of a package
-            expac -1 -S "%o" $argv[2..-1]
+        case json
+            set -l pkg $argv[2]
+
+            set data (yay -Su --print-format "%a
+%b
+%d
+%e
+%f
+%g
+%h
+%m
+%n
+%p
+%v
+%l
+%r
+%s
+%C
+%D
+%G
+%H
+%L
+%M
+%O
+%P
+%R" $pkg 2>/dev/null)
+
+            if test $status -ne 0
+                echo "Error: yay failed to retrieve package info" >&2
+                return 1
+            end
+
+            if test -z "$data"
+                echo "Error: No package info found for '$pkg'" >&2
+                return 1
+            end
+
+            set json
+
+            # Build JSON object
+            set --append json "{"
+
+            set --append json "\"name\": \"$data[9]\","
+            set --append json "\"description\": \"$data[3]\","
+
+            set --append json "\"version\": \"$data[11]\","
+            set --append json "\"size\": \"$data[14]\","
+            set --append json "\"repository\": \"$data[13]\","
+            set --append json "\"dependencies\": {"
+            set --append json "\"required\": \"$data[16]\","
+            set --append json "\"optional\": \"$data[21]\","
+            set --append json "\"check\": \"$data[15]\","
+            set --append json "\"make\": \"$data[20]\""
+            set --append json "},"
+            set --append json "\"groups\": \"$data[17]\","
+            set --append json "\"conflicts\": \"$data[18]\","
+            set --append json "\"provides\": \"$data[22]\","
+            set --append json "\"replaces\": \"$data[23]\","
+
+            set --append json "\"arch\": \"$data[1]\","
+            set --append json "\"buildddate\": \"$data[2]\","
+            set --append json "\"packager\": \"$data[10]\","
+            set --append json "\"base\": \"$data[4]\","
+            set --append json "\"filename\": \"$data[5]\","
+            set --append json "\"signature\": \"$data[6]\","
+            set --append json "\"sha256sum\": \"$data[7]\","
+            set --append json "\"md5sum\": \"$data[8]\","
+            set --append json "\"location\": \"$data[12]\","
+            set --append json "\"licenses\": \"$data[19]\""
+            set --append json "}"
+
+            echo $json | jq
         case updates sizes
-            set -l CACHED 0
-
-            set -l packages
-
+            set -l packages $(yay -Su --print-format "%s %n (%r)" | sort -h)
             echo "Fetching..."
-            set packages $(yay -Su --print-format "%s %n (%r)" | sort -h)
-            set CACHED 0
 
-            printf '%s\n' $packages | sort -h >$CACHE_FILE
+            if test $status -ne 0
+                set_color red
+                echo "Something went wrong."
+                set_color normal
+                return 1
+            end
+
+            # if no packages are found, exit
+            if test (count $packages) -eq 0
+                set_color green
+                echo "🥳 You are up to date!"
+                set_color normal
+                return 1
+            end
 
             # Build and display results
-            set -l total_bytes 0
-            set -l pkg_count 0
-            set -l processed
+            set -l bytes 0
+            set -l count 0
+            set -l results
 
             for line in $packages
                 set -l size (echo $line | awk '{print $1}')
@@ -157,32 +221,18 @@ function pkg --description 'Package utilities'
                 set -l repo (echo $line | awk '{print $3}' | tr -d '()')
 
                 if test -n "$size"; and test -n "$name"
-                    set total_bytes (math "$total_bytes + $size")
-                    set pkg_count (math "$pkg_count + 1")
+                    set bytes (math "$bytes + $size")
+                    set count (math "$count + 1")
                     set size_human (numfmt --to=iec --suffix=B $size)
-                    set processed $processed "$size_human|$name|$repo"
+                    set results $results "$size_human|$name|$repo"
                 end
             end
 
-            # Cache the results
-            printf '%s\n' $processed | sort -h | column -s "|" --table --table-column "name=Size,color=green,right" --table-column "name=Package,color=white" --table-column "name=Repo,color=grey"
-            # Summary with color
-            set -l total_human (numfmt --to=iec --suffix=B --format="%.1f" $total_bytes)
+            printf '%s\n' $results | sort -h | column -s "|" --table --table-column "name=Size,color=green,right" --table-column "name=Package,color=white" --table-column "name=Repo,color=grey"
             echo
-
-            echo "$(set_color red)==> $(set_color red)$total_human$(set_color normal)"
-            echo "$(set_color yellow)==> $pkg_count packages$(set_color normal)"
-            if test $CACHED -eq 1
-                set -l cache_time (date -r $CACHE_FILE +%s)
-                set -l now (date +%s)
-                set -l diff (math $now - $cache_time)
-                set -l minutes (math "round($diff / 60)")
-
-                echo "$(set_color blue)==> Cached $minutes minutes ago"
-            else
-                echo "$(set_color blue)==> Fetched just now"
-            end
-        case uppdate-system
+            echo "$(set_color red)==> $(set_color red)$(numfmt --to=iec --suffix=B --format="%.1f" $bytes)$(set_color normal)"
+            echo "$(set_color yellow)==> $count packages$(set_color normal)"
+        case update-system
             # Update the system
             paru -Syu --newsonupgrade --removemake
         case update-aur
@@ -198,7 +248,8 @@ end
 
 complete --command pkg --no-files
 complete -c pkg -f -n "not __fish_seen_subcommand_from info deps optional size updates" \
-    -a "info\t'Show information about a package' \
+    -a "info\t'Show package information' \
+        json\t'Show JSON package information' \
         deps\t'List dependencies of a package' \
         optional\t'List optional dependencies of a package' \
         updates\t'List packages marked for upgrade with sizes'
@@ -207,7 +258,7 @@ complete -c pkg -f -n "not __fish_seen_subcommand_from info deps optional size u
         clear\t'Clear the cache'"
 
 # For `deps`, `optional` and `size`, complete with available package names
-for sub in info deps optional size updates
+for sub in info deps optional size updates json
     complete -c pkg -f -n "__fish_seen_subcommand_from $sub" \
         -a "(__fish_print_packages)"
 end
