@@ -1,0 +1,24 @@
+<!--
+  - Copyright © 2025 Vira Software
+  - All rights reserved.
+  -
+  - This source code is proprietary and confidential.
+  - Unauthorized copying, modification, distribution, or use
+  - of this code, via any medium, is strictly prohibited.
+  -
+  - Developed by Vira Software (Owned by Astorino Mattia)
+  - https://vira.build
+  -->
+
+<svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M9.01465 2.7998H12.7998C14.0149 2.7998 15 3.78498 15 5H13C13 4.88953 12.9103 4.7998 12.7998 4.7998H8.18555L6.38574 3H3.2002C3.08974 3 3 3.08974 3 3.2002V11C3 11.1105 3.08973 11.2002 3.2002 11.2002H5V13.2002H3.2002C1.98518 13.2002 1 12.2151 1 11V3.2002C1 1.98517 1.98517 1 3.2002 1H7.21387L9.01465 2.7998Z" fill="#3F3737"/>
+<mask id="mask0_1411_1098" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="6" y="6" width="10" height="8">
+<rect x="6.67303" y="6.24997" width="8.65387" height="7.50002" rx="0.721156" fill="#00B6C2"/>
+</mask>
+<g mask="url(#mask0_1411_1098)">
+<rect x="6.67303" y="6.24997" width="8.65387" height="7.50002" fill="#343944"/>
+<path d="M13.6603 9.68874C13.0182 8.99255 11.9726 8.99255 11.3305 9.68874L8.08331 13.2094C8.2583 13.2888 8.45013 13.3333 8.65148 13.3333H13.4106C14.2197 13.3333 14.875 12.6228 14.875 11.7456V11.0057L13.6603 9.68874Z" fill="#AEE33E"/>
+<path d="M13.0833 11.6666H14.875V12.9166C14.875 13.1467 14.6884 13.3333 14.4583 13.3333H13.0833V11.6666Z" fill="#AEE33E"/>
+<path d="M8.61216 9.16662C9.15206 9.16662 9.58974 8.72894 9.58974 8.18904C9.58974 7.64913 9.15206 7.21146 8.61216 7.21146C8.07226 7.21146 7.63458 7.64913 7.63458 8.18904C7.63458 8.72894 8.07226 9.16662 8.61216 9.16662Z" fill="#FFCB6B"/>
+</g>
+</svg>

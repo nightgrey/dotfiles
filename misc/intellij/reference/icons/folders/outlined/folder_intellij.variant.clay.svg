@@ -1,0 +1,24 @@
+<!--
+  - Copyright © 2025 Vira Software
+  - All rights reserved.
+  -
+  - This source code is proprietary and confidential.
+  - Unauthorized copying, modification, distribution, or use
+  - of this code, via any medium, is strictly prohibited.
+  -
+  - Developed by Vira Software (Owned by Astorino Mattia)
+  - https://vira.build
+  -->
+
+<svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M9.01428 2.80012H12.8004C13.9853 2.80032 14.9477 3.73716 14.9948 4.91047C14.7935 4.80619 14.5698 4.73641 14.3297 4.71125L14.1285 4.70051H10.525C10.2733 4.70055 10.0264 4.73473 9.78967 4.80012H8.18616L6.38538 3.00032H3.19983C3.08962 3.00042 2.99989 3.08936 2.99963 3.19954V11.0003C2.9998 11.1106 3.08955 11.1994 3.19983 11.1995H5.69983V13.1995H3.19983C1.985 13.1994 0.999798 12.2152 0.999634 11.0003V3.19954C0.999886 1.98479 1.98505 1.00042 3.19983 1.00032H7.21448L9.01428 2.80012Z" fill="#3F3737"/>
+<path d="M14.1279 6C14.4612 6.00023 14.7314 6.28014 14.7314 6.625V10.3525C14.7314 10.7675 14.5717 11.1645 14.2891 11.457L12.2744 13.543C11.9905 13.8353 11.607 14 11.2061 14H7.60449C7.27107 14 7 13.72 7 13.375V9.64746C6.99999 9.23311 7.15934 8.83606 7.44238 8.54297L9.45703 6.45703C9.74091 6.16464 10.1244 6 10.5254 6H14.1279ZM7.9668 13H12.7988V8H7.9668V13Z" fill="url(#paint0_linear_1675_2572)"/>
+<path d="M10.6242 11.875H8.5705V12.375H10.6242V11.875Z" fill="white"/>
+<defs>
+<linearGradient id="paint0_linear_1675_2572" x1="7.10268" y1="13.84" x2="14.8157" y2="6.48964" gradientUnits="userSpaceOnUse">
+<stop stop-color="#FA6068"/>
+<stop offset="0.43" stop-color="#FA6068"/>
+<stop offset="0.99" stop-color="#D14748"/>
+</linearGradient>
+</defs>
+</svg>

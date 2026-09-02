@@ -1,0 +1,13 @@
+<!--
+  - Copyright © 2025 Vira Software
+  - All rights reserved.
+  -
+  - This source code is proprietary and confidential.
+  - Unauthorized copying, modification, distribution, or use
+  - of this code, via any medium, is strictly prohibited.
+  -
+  - Developed by Vira Software (Owned by Astorino Mattia)
+  - https://vira.build
+  -->
+
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="none" viewBox="0 0 16 16"><path fill="#373C4E" d="M9.015 2.8H12.8A2.2 2.2 0 0 1 15 5v2.214a1.55 1.55 0 0 0-.635-.597l-.107-.049a1.55 1.55 0 0 0-1.487.167 1 1 0 0 1-.23.04l-.208.01c-.12 0-.235-.025-.474-.113l-.284-.11c-.39-.156-1.07-.445-1.909-.445-.59 0-1.071.086-1.457.218l-.16.06q-.15.06-.278.127l-.23.136-.001.001-.176.13q-.037.03-.064.057c-.32.207-.56.527-.658.91l-.027.124-.014.119-.004.05a1 1 0 0 0-.004.141l.154 5.01H3.2A2.2 2.2 0 0 1 1 11V3.2A2.2 2.2 0 0 1 3.2 1h4.014zm.333 10.369v-.002l.005-.004z"/><path fill="#ff8b8b" d="M8.333 12s.334-.333 1.334-.333 1.666.666 2.666.666S13.667 12 13.667 12V8s-.334.333-1.334.333-1.666-.666-2.666-.666S8.333 8 8.333 8z"/><path stroke="#ffcb6b" stroke-linecap="round" stroke-linejoin="round" stroke-width=".5" d="m8.333 14.333-.19-6.19"/></svg>

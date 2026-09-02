@@ -1,0 +1,13 @@
+<!--
+  - Copyright © 2025 Vira Software
+  - All rights reserved.
+  -
+  - This source code is proprietary and confidential.
+  - Unauthorized copying, modification, distribution, or use
+  - of this code, via any medium, is strictly prohibited.
+  -
+  - Developed by Vira Software (Owned by Astorino Mattia)
+  - https://vira.build
+  -->
+
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="none" viewBox="0 0 16 16"><path fill="#2E483C" d="M9.015 2.8H12.8A2.2 2.2 0 0 1 15 5v1.374l-2.925-1.677a2.15 2.15 0 0 0-2.151 0L6.07 6.908A2.1 2.1 0 0 0 5 8.744v4.42l.001.036h-1.8A2.2 2.2 0 0 1 1 11V3.2A2.2 2.2 0 0 1 3.2 1h4.014z"/><path fill="#ffcb6b" d="m11.128 9.713 3.973-1.786-3.794-1.696c-.134-.045-.268-.045-.357 0L7.155 7.927z"/><path fill="#916b53" d="M11.574 10.472v5.356l3.75-1.651q.268-.135.268-.402V8.686zm-.892 0L6.664 8.686v5.089c0 .178.09.357.268.402l3.75 1.651z"/></svg>

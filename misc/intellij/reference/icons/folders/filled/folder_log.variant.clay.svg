@@ -1,0 +1,13 @@
+<!--
+  - Copyright © 2025 Vira Software
+  - All rights reserved.
+  -
+  - This source code is proprietary and confidential.
+  - Unauthorized copying, modification, distribution, or use
+  - of this code, via any medium, is strictly prohibited.
+  -
+  - Developed by Vira Software (Owned by Astorino Mattia)
+  - https://vira.build
+  -->
+
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="none" viewBox="0 0 16 16"><path fill="#3F3737" d="M9.014 2.8H12.8A2.2 2.2 0 0 1 15 5v.562a2.8 2.8 0 0 0-1.199-.656 2.27 2.27 0 0 0-1.829-.928h-1.944c-.751 0-1.416.366-1.83.928A2.826 2.826 0 0 0 6.09 7.64v5.277q0 .143.015.284H3.2A2.2 2.2 0 0 1 1 11V3.2A2.2 2.2 0 0 1 3.2 1h4.014zm3.92 3.31.15.001zl-.006-.03zm-.023-.108.008.034zm-.306-.49.012.011zm-.166-.115.046.028zM9.81 5.303l-.056.013zm2.259-.021"/><path fill="#ffcb6b" d="M8.917 6.111c-.844 0-1.528.684-1.528 1.528v5.278c0 .844.684 1.527 1.528 1.527h4.166c.844 0 1.528-.683 1.528-1.527V7.639c0-.844-.684-1.528-1.528-1.528z" opacity=".4"/><path fill="#ffcb6b" fill-rule="evenodd" d="M9.056 11.528c0-.23.186-.417.416-.417h3.056a.417.417 0 0 1 0 .833H9.472a.417.417 0 0 1-.416-.416m0-1.667c0-.23.186-.417.416-.417h3.056a.417.417 0 0 1 0 .834H9.472a.417.417 0 0 1-.416-.417" clip-rule="evenodd"/><path fill="#b2ccd6" fill-rule="evenodd" d="M9.056 6.25c0-.537.435-.972.972-.972h1.944a.972.972 0 0 1 0 1.944h-1.944a.97.97 0 0 1-.972-.972" clip-rule="evenodd"/></svg>

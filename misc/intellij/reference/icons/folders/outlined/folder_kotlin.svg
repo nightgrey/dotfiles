@@ -1,0 +1,23 @@
+<!--
+  - Copyright © 2025 Vira Software
+  - All rights reserved.
+  -
+  - This source code is proprietary and confidential.
+  - Unauthorized copying, modification, distribution, or use
+  - of this code, via any medium, is strictly prohibited.
+  -
+  - Developed by Vira Software (Owned by Astorino Mattia)
+  - https://vira.build
+  -->
+
+<svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M9.0141 2.79999H12.8002C13.9544 2.8001 14.8988 3.68908 14.9907 4.81952H12.8832C12.8578 4.80778 12.8301 4.80002 12.8002 4.79999H8.18597L6.38617 3.00018H3.19965C3.08935 3.00037 3.00043 3.09004 3.00043 3.20038V11.0002C3.00052 11.1105 3.08939 11.2002 3.19965 11.2004H5.92816V13.2004H3.19965C1.98484 13.2002 1.00052 12.215 1.00043 11.0002V3.20038C1.00043 1.98547 1.98478 1.00037 3.19965 1.00018H7.21429L9.0141 2.79999ZM15.0004 11.0002C15.0004 11.2354 14.9614 11.4615 14.893 11.674L13.6625 10.4514L15.0004 9.15936V11.0002Z" fill="#4A616C"/>
+<path d="M15.7834 14.6745H7.42816V6.31931H15.7834L11.5193 10.4363L15.7834 14.6745Z" fill="url(#paint0_radial_2060_2301)"/>
+<defs>
+<radialGradient id="paint0_radial_2060_2301" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(15.5056 6.66271) scale(9.5708)">
+<stop offset="0.003" stop-color="#FA6068"/>
+<stop offset="0.469" stop-color="#935EDD"/>
+<stop offset="1" stop-color="#5654BC"/>
+</radialGradient>
+</defs>
+</svg>

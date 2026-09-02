@@ -1,0 +1,175 @@
+<!--
+  ~ Copyright © 2026 Vira Software
+  ~ All rights reserved.
+  ~
+  ~ This source code is proprietary and confidential.
+  ~ Unauthorized copying, modification, distribution, or use
+  ~ of this code, via any medium, is strictly prohibited.
+  ~
+  ~ Developed by Vira Software (Owned by Astorino Mattia)
+  ~ https://vira.build
+  -->
+<!-- Plugin Configuration File. Read more: https://plugins.jetbrains.com/docs/intellij/plugin-configuration-file.html -->
+<!-- require-restart true is mandatory for paid plugins. See: https://plugins.jetbrains.com/docs/intellij/dynamic-plugins.html -->
+<idea-plugin require-restart="true">
+  <idea-version since-build="252" />
+  <change-notes><![CDATA[<h3>Release 2026.5.1</h3>
+<p>
+  View full release notes and changelog 
+  <a href="https://vira.featurebase.app/en/changelog?c=JetBrains">here</a>.
+</p>]]></change-notes>
+  <description><![CDATA[<div align="center">
+  <br />
+  <br />
+  <h3 align="center" title="Vira Theme">
+    <img alt="Vira Theme" src="https://vira-themes.github.io/vira-assets/assets/vira-theme/vira-theme.png" height="30" draggable="false" />
+  </h3>
+</div>
+<br />
+<div align="center">
+    <p align="center">
+        <hr />
+        <a href="https://vira.featurebase.app/en/help/collections/3549531-jetbrains">Documentation</a>
+        —
+        <a href="https://vira.build">Get a license</a>
+        —
+        <a href="https://vira.featurebase.app/en">Ask for new icons</a>
+        —
+        <a href="https://vira.featurebase.app/en/changelog?c=JetBrains">Release notes</a>
+        <hr />
+    </p>
+</div>
+<br />
+<br />
+<p>Vira Theme, the official successor to the widely loved Material Theme used by over 9 million developers, is a premium extension that brings a modern, seamless experience to JetBrains applications. It combines refined themes and icons in one package, offering enhanced customization, continuous updates, and a visually striking interface tailored for dark environments.</p>
+
+
+<img src="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fmineblocks.com%2F1%2Fwiki%2Fimages%2F5%2F59%2FEmpty.png" height="30">
+
+
+<h3><a href="https://vira.featurebase.app/en/help/articles/5013075-how-to-install">Install and activations →</a></h3>
+<h3><a href="https://vira.featurebase.app/en/help/articles/8530855-customisation">Customize theme colors →</a></h3>
+<h3><a href="https://vira.featurebase.app/en/help/articles/2382907-how-to-activate">Unlocking Vira Theme →</a></h3>
+
+<img src="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fmineblocks.com%2F1%2Fwiki%2Fimages%2F5%2F59%2FEmpty.png" height="30">
+
+
+<h2>Need Support?</h2>
+
+<p>Check out our <a href="https://vira.featurebase.app/en/help/collections/3549531-jetbrains">support platform</a> for troubleshooting.</p>
+
+<img src="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fmineblocks.com%2F1%2Fwiki%2Fimages%2F5%2F59%2FEmpty.png" height="30">
+
+
+<h2>Spread the world</h2>
+
+<p>Working on an open source project? Slap this badge on your README and let everyone know you're shipping with style.</p>
+
+<h4>Big</h4>
+
+<p><a href="https://vira.build"><img src="https://img.shields.io/badge/built%20with-Vira%20Theme-e9a581?style=for-the-badge&amp;labelColor=000000" alt="virabuild" /></a></p>
+
+<pre><code class="language-markdown">[![vira.build](https://img.shields.io/badge/built%20with-Vira%20Theme-e9a581?style=for-the-badge&amp;labelColor=000000)](https://vira.build)
+</code></pre>
+
+<h4>Small</h4>
+
+<p><a href="https://vira.build"><img src="https://img.shields.io/badge/built%20with-Vira%20Theme-e9a581?style=flat-square&amp;labelColor=000000" alt="virabuild" /></a></p>
+
+<pre><code class="language-markdown">[![vira.build](https://img.shields.io/badge/built%20with-Vira%20Theme-e9a581?style=flat-square&amp;labelColor=000000)](https://vira.build)
+</code></pre>
+
+<img src="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fmineblocks.com%2F1%2Fwiki%2Fimages%2F5%2F59%2FEmpty.png" height="30">
+
+
+
+<h2>About the name</h2>
+
+<p>The name <em>Vira</em> was born from the desire to evoke strength, transformation, and rebirth. Inspired by the Sanskrit word “vīra,” meaning hero or the courageous one, it symbolizes those who face change with determination and emerge stronger — much like the mythical phoenix rising from its ashes.</p>
+
+<p><em>Vira</em> stands for evolution, resilience, and the power of continual renewal.</p>
+
+<img src="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fmineblocks.com%2F1%2Fwiki%2Fimages%2F5%2F59%2FEmpty.png" height="200">
+
+
+<p align="center">
+  <img src="https://vira-themes.github.io/vira-assets/assets/vira/vira-logo-symbol.png" width="32" height="32"/>
+  <br />
+  Copyright &copy; Vira Software. All rights reserved.
+</p>
+
+
+<hr />
+
+<p align="center">
+  <small>Vira Theme is a Vira Software's commercial product developed by Mattia Astorino.</small>
+  <br />
+  <small>
+    By using this extension you agree with the End User Agreement published on <a href="https://vira.build">vira.build</a>
+  </small>
+</p>]]></description>
+  <version>2026.5.1</version>
+  <!-- Plugin unique identifier -->
+  <id>build.vira.vira-theme</id>
+  <!-- Plugin display name -->
+  <name>Vira Theme</name>
+  <!-- Plugin vendor -->
+  <vendor>vira</vendor>
+  <!-- Plugin dependencies -->
+  <depends>com.intellij.modules.platform</depends>
+  <!-- Resource bundle for i18n -->
+  <resource-bundle>messages.Dictionary</resource-bundle>
+  <!-- Plugin actions -->
+  <actions>
+    <!-- Main Vira Theme menu (visible in toolbar) -->
+    <group id="ViraTheme.menu" class="build.vira.theme.actions.ViraMenu" text="Vira Theme" description="Vira Theme menu" icon="build.vira.icons.UIIcons.viraLogoMono" popup="true">
+      <add-to-group group-id="MainToolbarRight" anchor="last" />
+    </group>
+    <!-- Accent color picker action group (used as submenu by ViraMenu) -->
+    <group id="ViraTheme.accentPicker" class="build.vira.theme.actions.AccentPicker" description="Set the accent color" icon="build.vira.icons.UIIcons.viraLogoMono" popup="true" />
+  </actions>
+  <!-- Plugin extensions -->
+  <extensions defaultExtensionNs="com.intellij">
+    <!-- Startup activity -->
+    <postStartupActivity implementation="build.vira.theme.startup.StartupActivity" />
+    <!-- Notification group -->
+    <notificationGroup id="notification" displayType="STICKY_BALLOON" isLogByDefault="true" />
+    <!-- Icon providers -->
+    <iconProvider implementation="build.vira.icons.providers.FileIconProvider" order="first" />
+    <iconProvider implementation="build.vira.icons.providers.FolderIconProvider" order="first" />
+    <!-- Settings configuration -->
+    <applicationConfigurable parentId="appearance" groupId="build.vira.settings" instance="build.vira.settings.ThemeSettingsConfigurable" id="vira.theme.settings" displayName="Vira Theme" />
+    <!-- Language-specific syntax annotators -->
+    <annotator language="JAVA" implementationClass="build.vira.theme.annotators.CommonAnnotator" />
+    <annotator language="kotlin" implementationClass="build.vira.theme.annotators.CommonAnnotator" />
+    <annotator language="JavaScript" implementationClass="build.vira.theme.annotators.CommonAnnotator" />
+    <annotator language="Python" implementationClass="build.vira.theme.annotators.CommonAnnotator" />
+    <annotator language="PHP" implementationClass="build.vira.theme.annotators.CommonAnnotator" />
+    <annotator language="C#" implementationClass="build.vira.theme.annotators.CommonAnnotator" />
+    <annotator language="RUBY" implementationClass="build.vira.theme.annotators.CommonAnnotator" />
+    <annotator language="RUST" implementationClass="build.vira.theme.annotators.CommonAnnotator" />
+    <annotator language="YAML" implementationClass="build.vira.theme.annotators.CommonAnnotator" />
+    <annotator language="GO" implementationClass="build.vira.theme.annotators.CommonAnnotator" />
+    <!-- Standard theme variants -->
+    <themeProvider id="build.vira.vira-teal" path="/themes/Vira-Teal.theme.json" />
+    <themeProvider id="build.vira.vira-graphene" path="/themes/Vira-Graphene.theme.json" />
+    <themeProvider id="build.vira.vira-ocean" path="/themes/Vira-Ocean.theme.json" />
+    <themeProvider id="build.vira.vira-palenight" path="/themes/Vira-Palenight.theme.json" />
+    <themeProvider id="build.vira.vira-deepforest" path="/themes/Vira-Deepforest.theme.json" />
+    <themeProvider id="build.vira.vira-carbon" path="/themes/Vira-Carbon.theme.json" />
+    <themeProvider id="build.vira.vira-montana" path="/themes/Vira-Montana.theme.json" />
+    <themeProvider id="build.vira.vira-sand" path="/themes/Vira-Sand.theme.json" />
+    <themeProvider id="build.vira.vira-clay" path="/themes/Vira-Clay.theme.json" />
+    <themeProvider id="build.vira.vira-anthracite" path="/themes/Vira-Anthracite.theme.json" />
+    <!-- High Contrast theme variants (currently disabled) -->
+    <!--        <themeProvider id="build.vira.vira-teal-hc" path="/themes/Vira-Teal-High-Contrast.theme.json"/>-->
+    <!--        <themeProvider id="build.vira.vira-graphene-hc" path="/themes/Vira-Graphene-High-Contrast.theme.json"/>-->
+    <!--        <themeProvider id="build.vira.vira-ocean-hc" path="/themes/Vira-Ocean-High-Contrast.theme.json"/>-->
+    <!--        <themeProvider id="build.vira.vira-palenight-hc" path="/themes/Vira-Palenight-High-Contrast.theme.json"/>-->
+    <!--        <themeProvider id="build.vira.vira-deepforest-hc" path="/themes/Vira-Deepforest-High-Contrast.theme.json"/>-->
+    <!--        <themeProvider id="build.vira.vira-carbon-hc" path="/themes/Vira-Carbon-High-Contrast.theme.json"/>-->
+  </extensions>
+  <applicationListeners>
+    <listener class="build.vira.theme.listeners.ThemeSwitchListener" topic="com.intellij.ide.ui.LafManagerListener" />
+  </applicationListeners>
+</idea-plugin>

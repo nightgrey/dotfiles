@@ -1,0 +1,20 @@
+<!--
+  - Copyright © 2025 Vira Software
+  - All rights reserved.
+  -
+  - This source code is proprietary and confidential.
+  - Unauthorized copying, modification, distribution, or use
+  - of this code, via any medium, is strictly prohibited.
+  -
+  - Developed by Vira Software (Owned by Astorino Mattia)
+  - https://vira.build
+  -->
+
+<svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M9.01465 2.7998H12.7998C14.0149 2.7998 15 3.78498 15 5V5.26953C14.7056 5.09906 14.3646 5 14 5H13C13 4.88953 12.9103 4.7998 12.7998 4.7998H8.18555L6.38574 3H3.2002C3.08974 3 3 3.08974 3 3.2002V11C3 11.1105 3.08973 11.2002 3.2002 11.2002H5V13.2002H3.2002C1.98518 13.2002 1 12.2151 1 11V3.2002C1 1.98517 1.98517 1 3.2002 1H7.21387L9.01465 2.7998Z" fill="#2E483C"/>
+<rect opacity="0.2" x="6.22223" y="6.22223" width="8.55556" height="8.55556" rx="1" fill="#F5F7F9"/>
+<rect x="7.44446" y="7.44446" width="2.44444" height="2.44444" rx="1" fill="#89DDFF"/>
+<rect x="11.1111" y="7.44446" width="2.44444" height="2.44444" rx="1" fill="#C3E88D"/>
+<rect x="11.1111" y="11.1111" width="2.44444" height="2.44444" rx="1" fill="#FF8B8B"/>
+<rect x="7.44446" y="11.1111" width="2.44444" height="2.44444" rx="1" fill="#F69DD5"/>
+</svg>

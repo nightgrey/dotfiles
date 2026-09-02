@@ -1,0 +1,13 @@
+<!--
+  - Copyright © 2025 Vira Software
+  - All rights reserved.
+  -
+  - This source code is proprietary and confidential.
+  - Unauthorized copying, modification, distribution, or use
+  - of this code, via any medium, is strictly prohibited.
+  -
+  - Developed by Vira Software (Owned by Astorino Mattia)
+  - https://vira.build
+  -->
+
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="none" viewBox="0 0 16 16"><path fill="#303236" d="M9.014 2.8H12.8A2.2 2.2 0 0 1 15 5v.529a6 6 0 0 0-9.075 7.67H3.2A2.2 2.2 0 0 1 1 11V3.2A2.2 2.2 0 0 1 3.2 1h4.014z"/><path fill="#fa6068" d="M11 13.333a3.333 3.333 0 1 0 0-6.666 3.333 3.333 0 0 0 0 6.666" opacity=".4"/><path fill="#ff8b8b" d="M12.229 11.646a.42.42 0 0 1-.295-.123l-1.228-1.228a.416.416 0 1 1 .589-.59l1.229 1.23a.417.417 0 0 1-.295.71M11 5.833A.417.417 0 1 0 11 5a.417.417 0 0 0 0 .833m3.241 1.343a.417.417 0 1 0 0-.834.417.417 0 0 0 0 .834m1.342 3.241a.417.417 0 1 0 0-.834.417.417 0 0 0 0 .834m-1.342 3.241a.417.417 0 1 0 0-.834.417.417 0 0 0 0 .834m-6.482 0a.417.417 0 1 0 0-.834.417.417 0 0 0 0 .834m-1.342-3.241a.417.417 0 1 0 0-.834.417.417 0 0 0 0 .834m1.342-3.241a.417.417 0 1 0 0-.834.417.417 0 0 0 0 .834"/></svg>

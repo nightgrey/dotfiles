@@ -1,0 +1,13 @@
+<!--
+  - Copyright © 2025 Vira Software
+  - All rights reserved.
+  -
+  - This source code is proprietary and confidential.
+  - Unauthorized copying, modification, distribution, or use
+  - of this code, via any medium, is strictly prohibited.
+  -
+  - Developed by Vira Software (Owned by Astorino Mattia)
+  - https://vira.build
+  -->
+
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="none" viewBox="0 0 16 16"><path fill="#686F93" fill-rule="evenodd" d="M3.2 1A2.2 2.2 0 0 0 1 3.2V11a2.2 2.2 0 0 0 2.2 2.2h2.386A6.5 6.5 0 0 1 15 5.022V5a2.2 2.2 0 0 0-2.2-2.2H9.014L7.214 1z" clip-rule="evenodd"/><path fill="#b2ccd6" d="M11.19 7.465a2.73 2.73 0 0 0-2.725 2.725 2.73 2.73 0 0 0 2.725 2.726 2.73 2.73 0 0 0 2.726-2.726 2.73 2.73 0 0 0-2.726-2.725m0 4.136a1.41 1.41 0 1 1 0-2.82 1.41 1.41 0 0 1 0 2.82"/><path fill="url(#a)" fill-rule="evenodd" d="M11.419 7.018V6a4.197 4.197 0 0 1 0 8.38v-1.017a3.186 3.186 0 0 0 2.953-3.173 3.185 3.185 0 0 0-2.953-3.172M8.787 12.27a3.17 3.17 0 0 1-.769-1.852H7a4.18 4.18 0 0 0 1.066 2.572zm2.175 2.11v-1.018a3.17 3.17 0 0 1-1.853-.769l-.72.72a4.18 4.18 0 0 0 2.573 1.067" clip-rule="evenodd"/><defs><linearGradient id="a" x1="11.58" x2="7.46" y1="6.59" y2="10.71" gradientUnits="userSpaceOnUse"><stop stop-color="#3965bd"/><stop offset="1" stop-color="#fa6068"/></linearGradient></defs></svg>
