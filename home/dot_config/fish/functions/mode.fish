@@ -1,4 +1,4 @@
-function mode2 -d "Switch scheduler mode"
+function mode -d "Switch scheduler mode"
     set -l current (scxctl get)
 
     switch $argv[1]

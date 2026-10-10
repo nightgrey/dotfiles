@@ -50,6 +50,8 @@ fish_add_path -g ./.venv/bin
 # ------------------------------------------------------------------------------
 source ~/.config/fish/temp.fish
 
+source /usr/share/doc/pkgfile/command-not-found.fish
+
 # Note: Completions and functions have to have only one completion/function per file.
 # The "more" folders contain multiple related ones per file.
 source ~/.config/fish/more-completions/*.fish
@@ -132,7 +134,7 @@ grove switch shell-init | source
 piri completion fish | source
 niri completions fish | source
 crush completion fish | source
-
+JUST_COMPLETE=fish just | source
 # ------------------------------------------------------------------------------
 # KEYBINDINGS
 # ------------------------------------------------------------------------------

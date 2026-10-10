@@ -12,6 +12,6 @@ pnpm = "latest"
 ruby = "4.0.3"
 watchexec = "latest"
 cargo-binstall = "latest"
-
+just = "latest" 
 [settings]
 experimental = true
